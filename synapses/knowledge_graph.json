@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Huseynov: Mirza",
-        "Fragrant",
         "Fragrant World",
         "Cithaeron",
         "Cithaeron contentum",
@@ -99,10 +97,11 @@
         "Won",
         "Polish Rally",
         "Leon",
-        "Leon Malhomme"
+        "Leon Malhomme",
+        "Ping",
+        "Summer: Ping"
     ],
     "edges": [
-        "Epsilon ===[cancri:]===> Epsilon Cancri",
         "Its ===[name]===> Bayer designati",
         "Vladimir ===[zografski:]===> Vladimir Zografski",
         "Took ===[14th]===> place the",
@@ -251,6 +250,7 @@
         "The ===[bank]===> located Maseru",
         "Mikołaj ===[marczyk:]===> Mikołaj Marczyk",
         "Won ===[the]===> Polish Rally",
-        "Leon ===[malhomme:]===> Leon Malhomme"
+        "Leon ===[malhomme:]===> Leon Malhomme",
+        "Ping ===[pong]===> Summer: Ping"
     ]
 }
