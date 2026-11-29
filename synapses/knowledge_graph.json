@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Hing",
-        "Estate: Hing",
-        "The",
         "was constructed",
         "Chille:",
         "commune the",
@@ -99,11 +96,12 @@
         "Hannah",
         "(album): Hannah",
         "Produced",
-        "Walsh the"
+        "Walsh the",
+        "Little",
+        "Country: Little",
+        "was released"
     ],
     "edges": [
-        "Deepack: ===[deepack]===> hardstyle duo",
-        "The ===[two]===> met high",
         "Yarovit: ===[yarovit,]===> Iarovit Polabian",
         "Sources ===[give]===> only brief",
         "Early ===[winters]===> Spires: The",
@@ -251,6 +249,8 @@
         "Ping ===[pong]===> Summer: Ping",
         "Bunheads: ===[bunheads]===> American comedy",
         "Hannah ===[georgas]===> (album): Hannah",
-        "Produced ===[graham]===> Walsh the"
+        "Produced ===[graham]===> Walsh the",
+        "Little ===[bit]===> Country: Little",
+        "The ===[album]===> was released"
     ]
 }
