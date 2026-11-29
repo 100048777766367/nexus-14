@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Cithaeron contentum",
-        "Africa",
-        "Beyazıt",
-        "Beyazıt Tower,",
         "Hing",
         "Estate: Hing",
         "The",
@@ -99,11 +95,13 @@
         "Ping",
         "Summer: Ping",
         "Bunheads:",
-        "American comedy"
+        "American comedy",
+        "Hannah",
+        "(album): Hannah",
+        "Produced",
+        "Walsh the"
     ],
     "edges": [
-        "Vladimir ===[zografski:]===> Vladimir Zografski",
-        "Took ===[14th]===> place the",
         "Deepack: ===[deepack]===> hardstyle duo",
         "The ===[two]===> met high",
         "Yarovit: ===[yarovit,]===> Iarovit Polabian",
@@ -251,6 +249,8 @@
         "Won ===[the]===> Polish Rally",
         "Leon ===[malhomme:]===> Leon Malhomme",
         "Ping ===[pong]===> Summer: Ping",
-        "Bunheads: ===[bunheads]===> American comedy"
+        "Bunheads: ===[bunheads]===> American comedy",
+        "Hannah ===[georgas]===> (album): Hannah",
+        "Produced ===[graham]===> Walsh the"
     ]
 }
