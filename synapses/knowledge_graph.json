@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "was constructed",
-        "Chille:",
-        "commune the",
         "Novgorodsky",
         "Novgorodsky District",
         "Fuchsia:",
@@ -99,11 +96,12 @@
         "Walsh the",
         "Little",
         "Country: Little",
-        "was released"
+        "was released",
+        "Kazakhs",
+        "Kazakhs China",
+        "one the"
     ],
     "edges": [
-        "Yarovit: ===[yarovit,]===> Iarovit Polabian",
-        "Sources ===[give]===> only brief",
         "Early ===[winters]===> Spires: The",
         "Saint ===[mark]===> Serbian Orthodox",
         "Rakuten ===[advertising:]===> Rakuten Advertising,",
@@ -251,6 +249,8 @@
         "Hannah ===[georgas]===> (album): Hannah",
         "Produced ===[graham]===> Walsh the",
         "Little ===[bit]===> Country: Little",
-        "The ===[album]===> was released"
+        "The ===[album]===> was released",
+        "Kazakhs ===[china:]===> Kazakhs China",
+        "They ===[are]===> one the"
     ]
 }
