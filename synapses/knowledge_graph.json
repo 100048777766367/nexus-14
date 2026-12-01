@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Novgorodsky",
-        "Novgorodsky District",
         "Fuchsia:",
         "genus flowering",
         "Moila",
@@ -99,10 +97,11 @@
         "was released",
         "Kazakhs",
         "Kazakhs China",
-        "one the"
+        "one the",
+        "Andrews'",
+        "American limited"
     ],
     "edges": [
-        "Early ===[winters]===> Spires: The",
         "Saint ===[mark]===> Serbian Orthodox",
         "Rakuten ===[advertising:]===> Rakuten Advertising,",
         "Lotfi ===[ben]===> Jeddou: Lotfi",
@@ -251,6 +250,7 @@
         "Little ===[bit]===> Country: Little",
         "The ===[album]===> was released",
         "Kazakhs ===[china:]===> Kazakhs China",
-        "They ===[are]===> one the"
+        "They ===[are]===> one the",
+        "Andrews' ===[dawn]===> American limited"
     ]
 }
