@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Fuchsia:",
-        "genus flowering",
         "Moila",
         "Moila Danda",
         "Schooner",
@@ -99,10 +97,11 @@
         "Kazakhs China",
         "one the",
         "Andrews'",
-        "American limited"
+        "American limited",
+        "Armani/silos:",
+        "fashion art"
     ],
     "edges": [
-        "Saint ===[mark]===> Serbian Orthodox",
         "Rakuten ===[advertising:]===> Rakuten Advertising,",
         "Lotfi ===[ben]===> Jeddou: Lotfi",
         "Rieux-minervois: ===[rieux-minervois]===> commune the",
@@ -251,6 +250,7 @@
         "The ===[album]===> was released",
         "Kazakhs ===[china:]===> Kazakhs China",
         "They ===[are]===> one the",
-        "Andrews' ===[dawn]===> American limited"
+        "Andrews' ===[dawn]===> American limited",
+        "Armani/silos: ===[armani/silos]===> fashion art"
     ]
 }
