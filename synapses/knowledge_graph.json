@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Moila",
-        "Moila Danda",
-        "Schooner",
-        "Vega two-masted,",
         "Originally",
         "the Etak,",
         "Subaru",
@@ -99,11 +95,13 @@
         "Andrews'",
         "American limited",
         "Armani/silos:",
-        "fashion art"
+        "fashion art",
+        "Adams",
+        "Adams Filmi",
+        "Founded",
+        "Abel Adams"
     ],
     "edges": [
-        "Rakuten ===[advertising:]===> Rakuten Advertising,",
-        "Lotfi ===[ben]===> Jeddou: Lotfi",
         "Rieux-minervois: ===[rieux-minervois]===> commune the",
         "Bolshaya ===[bronnaya]===> Synagogue: The",
         "San ===[luis]===> Potosí International",
@@ -251,6 +249,8 @@
         "Kazakhs ===[china:]===> Kazakhs China",
         "They ===[are]===> one the",
         "Andrews' ===[dawn]===> American limited",
-        "Armani/silos: ===[armani/silos]===> fashion art"
+        "Armani/silos: ===[armani/silos]===> fashion art",
+        "Adams ===[filmi:]===> Adams Filmi",
+        "Founded ===[1912]===> Abel Adams"
     ]
 }
