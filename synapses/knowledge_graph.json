@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Subaru",
-        "The Subaru",
         "Cool",
         "Cool Runnings",
         "Jaeger's",
@@ -99,10 +97,11 @@
         "Founded",
         "Abel Adams",
         "Journal",
-        "Systems, and"
+        "Systems, and",
+        "Roshan-ud-daulah:",
+        "known his"
     ],
     "edges": [
-        "Bolshaya ===[bronnaya]===> Synagogue: The",
         "San ===[luis]===> Potosí International",
         "Baghlah: ===[baghlah,]===> bagala, bugala",
         "L'épau ===[abbey:]===> L'Épau Royal",
@@ -251,6 +250,7 @@
         "Armani/silos: ===[armani/silos]===> fashion art",
         "Adams ===[filmi:]===> Adams Filmi",
         "Founded ===[1912]===> Abel Adams",
-        "Journal ===[circuits,]===> Systems, and"
+        "Journal ===[circuits,]===> Systems, and",
+        "Roshan-ud-daulah: ===[roshan-ud-daulah,]===> known his"
     ]
 }
