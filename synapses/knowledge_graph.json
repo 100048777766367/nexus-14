@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Originally",
-        "the Etak,",
         "Subaru",
         "The Subaru",
         "Cool",
@@ -99,10 +97,11 @@
         "Adams",
         "Adams Filmi",
         "Founded",
-        "Abel Adams"
+        "Abel Adams",
+        "Journal",
+        "Systems, and"
     ],
     "edges": [
-        "Rieux-minervois: ===[rieux-minervois]===> commune the",
         "Bolshaya ===[bronnaya]===> Synagogue: The",
         "San ===[luis]===> Potosí International",
         "Baghlah: ===[baghlah,]===> bagala, bugala",
@@ -251,6 +250,7 @@
         "Andrews' ===[dawn]===> American limited",
         "Armani/silos: ===[armani/silos]===> fashion art",
         "Adams ===[filmi:]===> Adams Filmi",
-        "Founded ===[1912]===> Abel Adams"
+        "Founded ===[1912]===> Abel Adams",
+        "Journal ===[circuits,]===> Systems, and"
     ]
 }
