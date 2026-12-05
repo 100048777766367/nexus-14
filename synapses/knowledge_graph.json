@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Cool",
-        "Cool Runnings",
         "Jaeger's",
         "The Jaeger's",
         "Found",
@@ -99,10 +97,11 @@
         "Journal",
         "Systems, and",
         "Roshan-ud-daulah:",
-        "known his"
+        "known his",
+        "Mathias",
+        "Light: The"
     ],
     "edges": [
-        "San ===[luis]===> Potosí International",
         "Baghlah: ===[baghlah,]===> bagala, bugala",
         "L'épau ===[abbey:]===> L'Épau Royal",
         "Opium ===[and]===> the Kung-Fu",
@@ -251,6 +250,7 @@
         "Adams ===[filmi:]===> Adams Filmi",
         "Founded ===[1912]===> Abel Adams",
         "Journal ===[circuits,]===> Systems, and",
-        "Roshan-ud-daulah: ===[roshan-ud-daulah,]===> known his"
+        "Roshan-ud-daulah: ===[roshan-ud-daulah,]===> known his",
+        "Mathias ===[point]===> Light: The"
     ]
 }
