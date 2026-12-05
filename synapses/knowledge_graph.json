@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Jaeger's",
-        "The Jaeger's",
         "Found",
         "Dominican Republic",
         "Ross:",
@@ -99,10 +97,11 @@
         "Roshan-ud-daulah:",
         "known his",
         "Mathias",
-        "Light: The"
+        "Light: The",
+        "West",
+        "Cliff Railway:"
     ],
     "edges": [
-        "Baghlah: ===[baghlah,]===> bagala, bugala",
         "L'épau ===[abbey:]===> L'Épau Royal",
         "Opium ===[and]===> the Kung-Fu",
         "Haunted ===[hotel:]===> Haunted Hotel",
@@ -251,6 +250,7 @@
         "Founded ===[1912]===> Abel Adams",
         "Journal ===[circuits,]===> Systems, and",
         "Roshan-ud-daulah: ===[roshan-ud-daulah,]===> known his",
-        "Mathias ===[point]===> Light: The"
+        "Mathias ===[point]===> Light: The",
+        "West ===[hill]===> Cliff Railway:"
     ]
 }
