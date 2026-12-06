@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Found",
-        "Dominican Republic",
-        "Ross:",
-        "Lynn Ross",
         "Dreams",
         "album): Dreams",
         "Susie",
@@ -99,11 +95,13 @@
         "Mathias",
         "Light: The",
         "West",
-        "Cliff Railway:"
+        "Cliff Railway:",
+        "Pomacea",
+        "Pomacea superba",
+        "Known",
+        "Colombia and"
     ],
     "edges": [
-        "L'épau ===[abbey:]===> L'Épau Royal",
-        "Opium ===[and]===> the Kung-Fu",
         "Haunted ===[hotel:]===> Haunted Hotel",
         "Kareem ===[jamar:]===> Kareem Jamar",
         "Glee ===[season]===> The first",
@@ -251,6 +249,8 @@
         "Journal ===[circuits,]===> Systems, and",
         "Roshan-ud-daulah: ===[roshan-ud-daulah,]===> known his",
         "Mathias ===[point]===> Light: The",
-        "West ===[hill]===> Cliff Railway:"
+        "West ===[hill]===> Cliff Railway:",
+        "Pomacea ===[superba:]===> Pomacea superba",
+        "Known ===[from]===> Colombia and"
     ]
 }
