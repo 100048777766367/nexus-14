@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Dreams",
-        "album): Dreams",
         "Susie",
         "Susie Lewis",
         "She",
@@ -99,10 +97,11 @@
         "Pomacea",
         "Pomacea superba",
         "Known",
-        "Colombia and"
+        "Colombia and",
+        "Belmeken",
+        "Belmeken summit"
     ],
     "edges": [
-        "Haunted ===[hotel:]===> Haunted Hotel",
         "Kareem ===[jamar:]===> Kareem Jamar",
         "Glee ===[season]===> The first",
         "Despair ===[the]===> debut studio",
@@ -251,6 +250,7 @@
         "Mathias ===[point]===> Light: The",
         "West ===[hill]===> Cliff Railway:",
         "Pomacea ===[superba:]===> Pomacea superba",
-        "Known ===[from]===> Colombia and"
+        "Known ===[from]===> Colombia and",
+        "Belmeken ===[(peak):]===> Belmeken summit"
     ]
 }
