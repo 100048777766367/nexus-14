@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Susie",
-        "Susie Lewis",
         "She",
         "known for",
         "Munroe",
@@ -99,10 +97,11 @@
         "Known",
         "Colombia and",
         "Belmeken",
-        "Belmeken summit"
+        "Belmeken summit",
+        "Holy",
+        "Church, Exmouth:"
     ],
     "edges": [
-        "Kareem ===[jamar:]===> Kareem Jamar",
         "Glee ===[season]===> The first",
         "Despair ===[the]===> debut studio",
         "Was ===[released]===> Octobe",
@@ -251,6 +250,7 @@
         "West ===[hill]===> Cliff Railway:",
         "Pomacea ===[superba:]===> Pomacea superba",
         "Known ===[from]===> Colombia and",
-        "Belmeken ===[(peak):]===> Belmeken summit"
+        "Belmeken ===[(peak):]===> Belmeken summit",
+        "Holy ===[trinity]===> Church, Exmouth:"
     ]
 }
