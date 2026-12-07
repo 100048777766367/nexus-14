@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "She",
-        "known for",
-        "Munroe",
-        "American businessman",
         "Easley",
         "the Oklahoma",
         "Former",
@@ -99,11 +95,13 @@
         "Belmeken",
         "Belmeken summit",
         "Holy",
-        "Church, Exmouth:"
+        "Church, Exmouth:",
+        "Entomophaga",
+        "Entomophaga grylli",
+        "The",
+        "agent one"
     ],
     "edges": [
-        "Glee ===[season]===> The first",
-        "Despair ===[the]===> debut studio",
         "Was ===[released]===> Octobe",
         "Area ===[code]===> 913: Area",
         "The ===[numbering]===> pla",
@@ -251,6 +249,8 @@
         "Pomacea ===[superba:]===> Pomacea superba",
         "Known ===[from]===> Colombia and",
         "Belmeken ===[(peak):]===> Belmeken summit",
-        "Holy ===[trinity]===> Church, Exmouth:"
+        "Holy ===[trinity]===> Church, Exmouth:",
+        "Entomophaga ===[grylli:]===> Entomophaga grylli",
+        "The ===[causal]===> agent one"
     ]
 }
