@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "302",
-        "Club Road",
         "1974",
         "1000: The",
         "Ketu",
@@ -99,10 +97,11 @@
         "Carman",
         "American educator",
         "Serving",
-        "Medal Contest"
+        "Medal Contest",
+        "Mexico–nicaragua",
+        "The nations"
     ],
     "edges": [
-        "The ===[numbering]===> pla",
         "First ===[universalist]===> Church (Cincinnati,",
         "Bhitargaon: ===[bhitargaon]===> town, near",
         "Erina ===[shire:]===> The Shire",
@@ -251,6 +250,7 @@
         "Entomophaga ===[grylli:]===> Entomophaga grylli",
         "The ===[causal]===> agent one",
         "Carman ===[was]===> American educator",
-        "Serving ===[superintendent]===> Medal Contest"
+        "Serving ===[superintendent]===> Medal Contest",
+        "Mexico–nicaragua ===[relations:]===> The nations"
     ]
 }
