@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Ketu",
-        "Ketu the",
         "Personified",
         "Rāhu and",
         "Sanjoy",
@@ -99,10 +97,11 @@
         "Mexico–nicaragua",
         "The nations",
         "Shota",
-        "Shota Kurosawa"
+        "Shota Kurosawa",
+        "Acridinae:",
+        "grasshopper subfamily"
     ],
     "edges": [
-        "Bhitargaon: ===[bhitargaon]===> town, near",
         "Erina ===[shire:]===> The Shire",
         "Samuel ===[copeland]===> House: The",
         "The ===[beautiful]===> Sinner: The",
@@ -251,6 +250,7 @@
         "Carman ===[was]===> American educator",
         "Serving ===[superintendent]===> Medal Contest",
         "Mexico–nicaragua ===[relations:]===> The nations",
-        "Shota ===[kurosawa:]===> Shota Kurosawa"
+        "Shota ===[kurosawa:]===> Shota Kurosawa",
+        "Acridinae: ===[the]===> grasshopper subfamily"
     ]
 }
