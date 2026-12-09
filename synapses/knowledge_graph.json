@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "1974",
-        "1000: The",
         "Ketu",
         "Ketu the",
         "Personified",
@@ -99,10 +97,11 @@
         "Serving",
         "Medal Contest",
         "Mexico–nicaragua",
-        "The nations"
+        "The nations",
+        "Shota",
+        "Shota Kurosawa"
     ],
     "edges": [
-        "First ===[universalist]===> Church (Cincinnati,",
         "Bhitargaon: ===[bhitargaon]===> town, near",
         "Erina ===[shire:]===> The Shire",
         "Samuel ===[copeland]===> House: The",
@@ -251,6 +250,7 @@
         "The ===[causal]===> agent one",
         "Carman ===[was]===> American educator",
         "Serving ===[superintendent]===> Medal Contest",
-        "Mexico–nicaragua ===[relations:]===> The nations"
+        "Mexico–nicaragua ===[relations:]===> The nations",
+        "Shota ===[kurosawa:]===> Shota Kurosawa"
     ]
 }
