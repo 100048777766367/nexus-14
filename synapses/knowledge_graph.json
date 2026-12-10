@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Personified",
-        "Rāhu and",
         "Sanjoy",
         "Sanjoy Sen",
         "Under",
@@ -99,10 +97,11 @@
         "Shota",
         "Shota Kurosawa",
         "Acridinae:",
-        "grasshopper subfamily"
+        "grasshopper subfamily",
+        "Larry",
+        "Laurence Earl"
     ],
     "edges": [
-        "Erina ===[shire:]===> The Shire",
         "Samuel ===[copeland]===> House: The",
         "The ===[beautiful]===> Sinner: The",
         "Van ===[dyke]===> and starring",
@@ -251,6 +250,7 @@
         "Serving ===[superintendent]===> Medal Contest",
         "Mexico–nicaragua ===[relations:]===> The nations",
         "Shota ===[kurosawa:]===> Shota Kurosawa",
-        "Acridinae: ===[the]===> grasshopper subfamily"
+        "Acridinae: ===[the]===> grasshopper subfamily",
+        "Larry ===[crosby:]===> Laurence Earl"
     ]
 }
