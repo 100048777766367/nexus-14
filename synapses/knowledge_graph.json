@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Sanjoy",
-        "Sanjoy Sen",
-        "Under",
-        "leadership Mohun",
         "Babak",
         "Babak Hatami",
         "Dongcheng",
@@ -99,11 +95,13 @@
         "Acridinae:",
         "grasshopper subfamily",
         "Larry",
-        "Laurence Earl"
+        "Laurence Earl",
+        "Isabelle",
+        "Isabelle Frances",
+        "December",
+        "she"
     ],
     "edges": [
-        "Samuel ===[copeland]===> House: The",
-        "The ===[beautiful]===> Sinner: The",
         "Van ===[dyke]===> and starring",
         "Leslie ===[davenport:]===> Frank William",
         "Four ===[rivers]===> Conference (Illinois):",
@@ -251,6 +249,8 @@
         "Mexico–nicaragua ===[relations:]===> The nations",
         "Shota ===[kurosawa:]===> Shota Kurosawa",
         "Acridinae: ===[the]===> grasshopper subfamily",
-        "Larry ===[crosby:]===> Laurence Earl"
+        "Larry ===[crosby:]===> Laurence Earl",
+        "Isabelle ===[daniels:]===> Isabelle Frances",
+        "December ===[1956,]===> she"
     ]
 }
