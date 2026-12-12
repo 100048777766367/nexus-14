@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Dongcheng",
-        "Dongguan: Dongcheng",
-        "Nexus-14:",
         "Giao Điểm",
         "Nesticus",
         "Nesticus silvestrii",
@@ -99,11 +96,12 @@
         "December",
         "she",
         "Choryń:",
-        "village the"
+        "village the",
+        "Meydan",
+        "Meydan Racecourse",
+        "half mile"
     ],
     "edges": [
-        "Leslie ===[davenport:]===> Frank William",
-        "Four ===[rivers]===> Conference (Illinois):",
         "The ===[conference]===> participated athlet",
         "Håkvik ===[chapel:]===> Håkvik Chapel",
         "Ditomyiidae: ===[the]===> Ditomyiidae are",
@@ -251,6 +249,8 @@
         "Larry ===[crosby:]===> Laurence Earl",
         "Isabelle ===[daniels:]===> Isabelle Frances",
         "December ===[1956,]===> she",
-        "Choryń: ===[choryń]===> village the"
+        "Choryń: ===[choryń]===> village the",
+        "Meydan ===[racecourse:]===> Meydan Racecourse",
+        "The ===[grandstand]===> half mile"
     ]
 }
