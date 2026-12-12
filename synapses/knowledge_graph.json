@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Babak",
-        "Babak Hatami",
         "Dongcheng",
         "Dongguan: Dongcheng",
         "Nexus-14:",
@@ -99,10 +97,11 @@
         "Isabelle",
         "Isabelle Frances",
         "December",
-        "she"
+        "she",
+        "Choryń:",
+        "village the"
     ],
     "edges": [
-        "Van ===[dyke]===> and starring",
         "Leslie ===[davenport:]===> Frank William",
         "Four ===[rivers]===> Conference (Illinois):",
         "The ===[conference]===> participated athlet",
@@ -251,6 +250,7 @@
         "Acridinae: ===[the]===> grasshopper subfamily",
         "Larry ===[crosby:]===> Laurence Earl",
         "Isabelle ===[daniels:]===> Isabelle Frances",
-        "December ===[1956,]===> she"
+        "December ===[1956,]===> she",
+        "Choryń: ===[choryń]===> village the"
     ]
 }
