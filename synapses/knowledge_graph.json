@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Giao Điểm",
-        "Nesticus",
         "Nesticus silvestrii",
         "North America,",
         "Expeditionary",
@@ -99,10 +97,11 @@
         "village the",
         "Meydan",
         "Meydan Racecourse",
-        "half mile"
+        "half mile",
+        "Andrew",
+        "Andrew Hickenlooper"
     ],
     "edges": [
-        "The ===[conference]===> participated athlet",
         "Håkvik ===[chapel:]===> Håkvik Chapel",
         "Ditomyiidae: ===[the]===> Ditomyiidae are",
         "They ===[are]===> found worldwide,",
@@ -251,6 +250,7 @@
         "December ===[1956,]===> she",
         "Choryń: ===[choryń]===> village the",
         "Meydan ===[racecourse:]===> Meydan Racecourse",
-        "The ===[grandstand]===> half mile"
+        "The ===[grandstand]===> half mile",
+        "Andrew ===[hickenlooper:]===> Andrew Hickenlooper"
     ]
 }
