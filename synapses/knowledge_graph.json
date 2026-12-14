@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Nesticus silvestrii",
-        "North America,",
         "Expeditionary",
         "group: the",
         "Wwa",
@@ -99,10 +97,11 @@
         "Meydan Racecourse",
         "half mile",
         "Andrew",
-        "Andrew Hickenlooper"
+        "Andrew Hickenlooper",
+        "Supermax",
+        "series): Supermax"
     ],
     "edges": [
-        "Håkvik ===[chapel:]===> Håkvik Chapel",
         "Ditomyiidae: ===[the]===> Ditomyiidae are",
         "They ===[are]===> found worldwide,",
         "Building ===[202]===> Park Avenue:",
@@ -251,6 +250,7 @@
         "Choryń: ===[choryń]===> village the",
         "Meydan ===[racecourse:]===> Meydan Racecourse",
         "The ===[grandstand]===> half mile",
-        "Andrew ===[hickenlooper:]===> Andrew Hickenlooper"
+        "Andrew ===[hickenlooper:]===> Andrew Hickenlooper",
+        "Supermax ===[(spanish]===> series): Supermax"
     ]
 }
