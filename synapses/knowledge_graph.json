@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Expeditionary",
-        "group: the",
-        "Wwa",
         "Heavyweight Championship:",
         "Suzemsky",
         "Suzemsky District",
@@ -99,11 +96,12 @@
         "Andrew",
         "Andrew Hickenlooper",
         "Supermax",
-        "series): Supermax"
+        "series): Supermax",
+        "Tunhovdfjorden:",
+        "lake Nore",
+        "has area"
     ],
     "edges": [
-        "Ditomyiidae: ===[the]===> Ditomyiidae are",
-        "They ===[are]===> found worldwide,",
         "Building ===[202]===> Park Avenue:",
         "Zhou ===[wenzhong:]===> Zhou Wenzhong",
         "Served ===[ambassador]===> the United",
@@ -251,6 +249,8 @@
         "Meydan ===[racecourse:]===> Meydan Racecourse",
         "The ===[grandstand]===> half mile",
         "Andrew ===[hickenlooper:]===> Andrew Hickenlooper",
-        "Supermax ===[(spanish]===> series): Supermax"
+        "Supermax ===[(spanish]===> series): Supermax",
+        "Tunhovdfjorden: ===[tunhovdfjorden]===> lake Nore",
+        "The ===[lake]===> has area"
     ]
 }
