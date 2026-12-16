@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Suzemsky District",
-        "Juha",
         "Valkama",
         "former competitive",
         "Teamed",
@@ -99,10 +97,11 @@
         "lake Nore",
         "has area",
         "All",
-        "Anglo-Indian Association:"
+        "Anglo-Indian Association:",
+        "Ōta",
+        "Ōta Jinja"
     ],
     "edges": [
-        "Zhou ===[wenzhong:]===> Zhou Wenzhong",
         "Served ===[ambassador]===> the United",
         "Tilly ===[bébé:]===> Mathilde Rupp,",
         "She ===[was]===> noted for",
@@ -251,6 +250,7 @@
         "Supermax ===[(spanish]===> series): Supermax",
         "Tunhovdfjorden: ===[tunhovdfjorden]===> lake Nore",
         "The ===[lake]===> has area",
-        "All ===[india]===> Anglo-Indian Association:"
+        "All ===[india]===> Anglo-Indian Association:",
+        "Ōta ===[shrine:]===> Ōta Jinja"
     ]
 }
