@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Heavyweight Championship:",
-        "Suzemsky",
         "Suzemsky District",
         "Juha",
         "Valkama",
@@ -99,10 +97,11 @@
         "series): Supermax",
         "Tunhovdfjorden:",
         "lake Nore",
-        "has area"
+        "has area",
+        "All",
+        "Anglo-Indian Association:"
     ],
     "edges": [
-        "Building ===[202]===> Park Avenue:",
         "Zhou ===[wenzhong:]===> Zhou Wenzhong",
         "Served ===[ambassador]===> the United",
         "Tilly ===[bébé:]===> Mathilde Rupp,",
@@ -251,6 +250,7 @@
         "Andrew ===[hickenlooper:]===> Andrew Hickenlooper",
         "Supermax ===[(spanish]===> series): Supermax",
         "Tunhovdfjorden: ===[tunhovdfjorden]===> lake Nore",
-        "The ===[lake]===> has area"
+        "The ===[lake]===> has area",
+        "All ===[india]===> Anglo-Indian Association:"
     ]
 }
