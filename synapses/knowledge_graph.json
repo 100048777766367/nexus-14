@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Teamed",
-        "Jessica Huot",
-        "They",
-        "the 2002–04",
         "Asplenium",
         "Asplenium auritum,",
         "Lerner",
@@ -99,11 +95,13 @@
         "Ōta",
         "Ōta Jinja",
         "Dude",
-        "Winner: Dude"
+        "Winner: Dude",
+        "Berea,",
+        "Berea city",
+        "Its",
+        "was 18,545"
     ],
     "edges": [
-        "Tilly ===[bébé:]===> Mathilde Rupp,",
-        "She ===[was]===> noted for",
         "Lukut ===[fort]===> and Museum:",
         "The ===[fort]===> was built",
         "The ===[new]===> York Album:",
@@ -251,6 +249,8 @@
         "The ===[lake]===> has area",
         "All ===[india]===> Anglo-Indian Association:",
         "Ōta ===[shrine:]===> Ōta Jinja",
-        "Dude ===[water]===> Winner: Dude"
+        "Dude ===[water]===> Winner: Dude",
+        "Berea, ===[ohio:]===> Berea city",
+        "Its ===[population]===> was 18,545"
     ]
 }
