@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Valkama",
-        "former competitive",
         "Teamed",
         "Jessica Huot",
         "They",
@@ -99,10 +97,11 @@
         "All",
         "Anglo-Indian Association:",
         "Ōta",
-        "Ōta Jinja"
+        "Ōta Jinja",
+        "Dude",
+        "Winner: Dude"
     ],
     "edges": [
-        "Served ===[ambassador]===> the United",
         "Tilly ===[bébé:]===> Mathilde Rupp,",
         "She ===[was]===> noted for",
         "Lukut ===[fort]===> and Museum:",
@@ -251,6 +250,7 @@
         "Tunhovdfjorden: ===[tunhovdfjorden]===> lake Nore",
         "The ===[lake]===> has area",
         "All ===[india]===> Anglo-Indian Association:",
-        "Ōta ===[shrine:]===> Ōta Jinja"
+        "Ōta ===[shrine:]===> Ōta Jinja",
+        "Dude ===[water]===> Winner: Dude"
     ]
 }
