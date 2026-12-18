@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Hygrotus",
-        "Hygrotus confluens",
         "Central",
         "Lesotho: The",
         "located Maseru",
@@ -99,10 +97,11 @@
         "Sophie",
         "Marie-Sophie Germain",
         "Despite",
-        "opposition from"
+        "opposition from",
+        "Steinbach,",
+        "Steinbach commune"
     ],
     "edges": [
-        "There ===[are]===> least four",
         "Amorupi: ===[amorupi]===> genus beetles",
         "Why ===[don't]===> They Let",
         "Sadolin ===[sports]===> Hall: The",
@@ -251,6 +250,7 @@
         "The ===[show]===> aired Gemini",
         "Exoneura ===[excavata:]===> Exoneura excavata,",
         "Sophie ===[germain:]===> Marie-Sophie Germain",
-        "Despite ===[initial]===> opposition from"
+        "Despite ===[initial]===> opposition from",
+        "Steinbach, ===[haut-rhin:]===> Steinbach commune"
     ]
 }
