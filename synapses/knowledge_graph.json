@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Loewe: Lerner",
-        "Jaane",
         "Kya: Jaane",
         "Aleiodes:",
         "genus the",
@@ -99,10 +97,11 @@
         "was 18,545",
         "Chakravakam",
         "series): Chakravakam",
-        "aired Gemini"
+        "aired Gemini",
+        "Exoneura",
+        "Exoneura excavata,"
     ],
     "edges": [
-        "The ===[new]===> York Album:",
         "Hermes: ===[adrianus]===> Johannes \"Ad\"",
         "Ptilostomis: ===[ptilostomis]===> genus giant",
         "There ===[are]===> least four",
@@ -251,6 +250,7 @@
         "Berea, ===[ohio:]===> Berea city",
         "Its ===[population]===> was 18,545",
         "Chakravakam ===[(tv]===> series): Chakravakam",
-        "The ===[show]===> aired Gemini"
+        "The ===[show]===> aired Gemini",
+        "Exoneura ===[excavata:]===> Exoneura excavata,"
     ]
 }
