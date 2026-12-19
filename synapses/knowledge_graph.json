@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Polish Rally",
-        "Leon",
         "Leon Malhomme",
         "Ping",
         "Summer: Ping",
@@ -99,10 +97,11 @@
         "French",
         "Federation: The",
         "Was",
-        "1920, and"
+        "1920, and",
+        "Killin'",
+        "\"Killin' Good\""
     ],
     "edges": [
-        "Was ===[opened]===> 2010 and",
         "Bianca ===[spender:]===> Bianca Spender",
         "Biesenthal-barnim: ===[amt]===> Biesenthal-Barnim Amt",
         "Its ===[seat]===> the town",
@@ -251,6 +250,7 @@
         "Steinbach, ===[haut-rhin:]===> Steinbach commune",
         "Green ===[line]===> (Karachi Breeze):",
         "French ===[tennis]===> Federation: The",
-        "Was ===[founded]===> 1920, and"
+        "Was ===[founded]===> 1920, and",
+        "Killin' ===[good:]===> \"Killin' Good\""
     ]
 }
