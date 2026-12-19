@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Central",
-        "Lesotho: The",
         "located Maseru",
         "Mikołaj",
         "Mikołaj Marczyk",
@@ -99,10 +97,11 @@
         "Despite",
         "opposition from",
         "Steinbach,",
-        "Steinbach commune"
+        "Steinbach commune",
+        "Green",
+        "(Karachi Breeze):"
     ],
     "edges": [
-        "Amorupi: ===[amorupi]===> genus beetles",
         "Why ===[don't]===> They Let",
         "Sadolin ===[sports]===> Hall: The",
         "Was ===[opened]===> 2010 and",
@@ -251,6 +250,7 @@
         "Exoneura ===[excavata:]===> Exoneura excavata,",
         "Sophie ===[germain:]===> Marie-Sophie Germain",
         "Despite ===[initial]===> opposition from",
-        "Steinbach, ===[haut-rhin:]===> Steinbach commune"
+        "Steinbach, ===[haut-rhin:]===> Steinbach commune",
+        "Green ===[line]===> (Karachi Breeze):"
     ]
 }
