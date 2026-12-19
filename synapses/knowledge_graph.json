@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Leon Malhomme",
-        "Ping",
-        "Summer: Ping",
-        "Bunheads:",
         "American comedy",
         "Hannah",
         "(album): Hannah",
@@ -99,11 +95,13 @@
         "Was",
         "1920, and",
         "Killin'",
-        "\"Killin' Good\""
+        "\"Killin' Good\"",
+        "Gbenga",
+        "Gbenga Adeyinka",
+        "Hails",
+        "Abeokuta Ogun"
     ],
     "edges": [
-        "Bianca ===[spender:]===> Bianca Spender",
-        "Biesenthal-barnim: ===[amt]===> Biesenthal-Barnim Amt",
         "Its ===[seat]===> the town",
         "John ===[hannaford]===> (Canadian civil",
         "Sullivan: ===[george]===> Henry Sullivan",
@@ -251,6 +249,8 @@
         "Green ===[line]===> (Karachi Breeze):",
         "French ===[tennis]===> Federation: The",
         "Was ===[founded]===> 1920, and",
-        "Killin' ===[good:]===> \"Killin' Good\""
+        "Killin' ===[good:]===> \"Killin' Good\"",
+        "Gbenga ===[adeyinka:]===> Gbenga Adeyinka",
+        "Hails ===[from]===> Abeokuta Ogun"
     ]
 }
