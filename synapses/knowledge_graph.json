@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "located Maseru",
-        "Mikołaj",
-        "Mikołaj Marczyk",
-        "Won",
         "Polish Rally",
         "Leon",
         "Leon Malhomme",
@@ -99,11 +95,13 @@
         "Steinbach,",
         "Steinbach commune",
         "Green",
-        "(Karachi Breeze):"
+        "(Karachi Breeze):",
+        "French",
+        "Federation: The",
+        "Was",
+        "1920, and"
     ],
     "edges": [
-        "Why ===[don't]===> They Let",
-        "Sadolin ===[sports]===> Hall: The",
         "Was ===[opened]===> 2010 and",
         "Bianca ===[spender:]===> Bianca Spender",
         "Biesenthal-barnim: ===[amt]===> Biesenthal-Barnim Amt",
@@ -251,6 +249,8 @@
         "Sophie ===[germain:]===> Marie-Sophie Germain",
         "Despite ===[initial]===> opposition from",
         "Steinbach, ===[haut-rhin:]===> Steinbach commune",
-        "Green ===[line]===> (Karachi Breeze):"
+        "Green ===[line]===> (Karachi Breeze):",
+        "French ===[tennis]===> Federation: The",
+        "Was ===[founded]===> 1920, and"
     ]
 }
