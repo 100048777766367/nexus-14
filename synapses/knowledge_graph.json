@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Little",
-        "Country: Little",
-        "was released",
-        "Kazakhs",
         "Kazakhs China",
         "one the",
         "Andrews'",
@@ -99,11 +95,13 @@
         "Maria Janna",
         "Turmstraße",
         "Turmstraße Berlin",
-        "located fare"
+        "located fare",
+        "James",
+        "neighbourhood Toronto,",
+        "Lies",
+        "northeast corner"
     ],
     "edges": [
-        "The ===[president]===> pro",
-        "2024 ===[mubadala]===> Citi Open",
         "2k22 ===[tunguska:]===> The 2K22",
         "Railway ===[the]===> Prince Imperial:",
         "Protvino: ===[protvino]===> town Moscow",
@@ -251,6 +249,8 @@
         "Hails ===[from]===> Abeokuta Ogun",
         "Marjan ===[schwegman:]===> Maria Janna",
         "Turmstraße ===[station:]===> Turmstraße Berlin",
-        "The ===[station]===> located fare"
+        "The ===[station]===> located fare",
+        "James ===[town]===> neighbourhood Toronto,",
+        "Lies ===[the]===> northeast corner"
     ]
 }
