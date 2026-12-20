@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "(album): Hannah",
-        "Produced",
-        "Walsh the",
         "Little",
         "Country: Little",
         "was released",
@@ -99,11 +96,12 @@
         "Hails",
         "Abeokuta Ogun",
         "Marjan",
-        "Maria Janna"
+        "Maria Janna",
+        "Turmstraße",
+        "Turmstraße Berlin",
+        "located fare"
     ],
     "edges": [
-        "John ===[hannaford]===> (Canadian civil",
-        "Sullivan: ===[george]===> Henry Sullivan",
         "The ===[president]===> pro",
         "2024 ===[mubadala]===> Citi Open",
         "2k22 ===[tunguska:]===> The 2K22",
@@ -251,6 +249,8 @@
         "Killin' ===[good:]===> \"Killin' Good\"",
         "Gbenga ===[adeyinka:]===> Gbenga Adeyinka",
         "Hails ===[from]===> Abeokuta Ogun",
-        "Marjan ===[schwegman:]===> Maria Janna"
+        "Marjan ===[schwegman:]===> Maria Janna",
+        "Turmstraße ===[station:]===> Turmstraße Berlin",
+        "The ===[station]===> located fare"
     ]
 }
