@@ -1,10 +1,5 @@
 {
     "nodes": [
-        "Kazakhs China",
-        "one the",
-        "Andrews'",
-        "American limited",
-        "Armani/silos:",
         "fashion art",
         "Adams",
         "Adams Filmi",
@@ -99,12 +94,14 @@
         "James",
         "neighbourhood Toronto,",
         "Lies",
-        "northeast corner"
+        "northeast corner",
+        "Põlva",
+        "Põlva Lootos",
+        "was founded",
+        "Lootospark",
+        "home stad"
     ],
     "edges": [
-        "2k22 ===[tunguska:]===> The 2K22",
-        "Railway ===[the]===> Prince Imperial:",
-        "Protvino: ===[protvino]===> town Moscow",
         "Tamwe ===[township:]===> Tamwe Township",
         "The ===[township]===> comprises wards,",
         "Echigo-takiya ===[station:]===> Echigo-Takiya Station",
@@ -251,6 +248,9 @@
         "Turmstraße ===[station:]===> Turmstraße Berlin",
         "The ===[station]===> located fare",
         "James ===[town]===> neighbourhood Toronto,",
-        "Lies ===[the]===> northeast corner"
+        "Lies ===[the]===> northeast corner",
+        "Põlva ===[lootos:]===> Põlva Lootos",
+        "The ===[club]===> was founded",
+        "Lootospark ===[their]===> home stad"
     ]
 }
