@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "American comedy",
-        "Hannah",
         "(album): Hannah",
         "Produced",
         "Walsh the",
@@ -99,10 +97,11 @@
         "Gbenga",
         "Gbenga Adeyinka",
         "Hails",
-        "Abeokuta Ogun"
+        "Abeokuta Ogun",
+        "Marjan",
+        "Maria Janna"
     ],
     "edges": [
-        "Its ===[seat]===> the town",
         "John ===[hannaford]===> (Canadian civil",
         "Sullivan: ===[george]===> Henry Sullivan",
         "The ===[president]===> pro",
@@ -251,6 +250,7 @@
         "Was ===[founded]===> 1920, and",
         "Killin' ===[good:]===> \"Killin' Good\"",
         "Gbenga ===[adeyinka:]===> Gbenga Adeyinka",
-        "Hails ===[from]===> Abeokuta Ogun"
+        "Hails ===[from]===> Abeokuta Ogun",
+        "Marjan ===[schwegman:]===> Maria Janna"
     ]
 }
