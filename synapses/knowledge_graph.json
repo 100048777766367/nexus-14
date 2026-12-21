@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "fashion art",
-        "Adams",
-        "Adams Filmi",
         "Founded",
         "Abel Adams",
         "Journal",
@@ -99,11 +96,12 @@
         "Põlva Lootos",
         "was founded",
         "Lootospark",
-        "home stad"
+        "home stad",
+        "the Rain",
+        "Wild",
+        "identification and"
     ],
     "edges": [
-        "Tamwe ===[township:]===> Tamwe Township",
-        "The ===[township]===> comprises wards,",
         "Echigo-takiya ===[station:]===> Echigo-Takiya Station",
         "Gopal ===[krishna]===> Pillai: Gopal",
         "Pillai ===[retired]===> Indian Administrative",
@@ -251,6 +249,8 @@
         "Lies ===[the]===> northeast corner",
         "Põlva ===[lootos:]===> Põlva Lootos",
         "The ===[club]===> was founded",
-        "Lootospark ===[their]===> home stad"
+        "Lootospark ===[their]===> home stad",
+        "All ===[that]===> the Rain",
+        "Wild ===[mushroom]===> identification and"
     ]
 }
