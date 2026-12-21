@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Founded",
-        "Abel Adams",
-        "Journal",
         "Systems, and",
         "Roshan-ud-daulah:",
         "known his",
@@ -99,11 +96,12 @@
         "home stad",
         "the Rain",
         "Wild",
-        "identification and"
+        "identification and",
+        "John",
+        "(Regius Professor):",
+        "Pembroke Hall,"
     ],
     "edges": [
-        "Echigo-takiya ===[station:]===> Echigo-Takiya Station",
-        "Gopal ===[krishna]===> Pillai: Gopal",
         "Pillai ===[retired]===> Indian Administrative",
         "Three-toed ===[parrotbill:]===> The three-toed",
         "Endemic ===[central]===> China",
@@ -251,6 +249,8 @@
         "The ===[club]===> was founded",
         "Lootospark ===[their]===> home stad",
         "All ===[that]===> the Rain",
-        "Wild ===[mushroom]===> identification and"
+        "Wild ===[mushroom]===> identification and",
+        "John ===[young]===> (Regius Professor):",
+        "Was ===[master]===> Pembroke Hall,"
     ]
 }
