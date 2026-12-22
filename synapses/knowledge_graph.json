@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Cliff Railway:",
-        "Pomacea",
-        "Pomacea superba",
-        "Known",
         "Colombia and",
         "Belmeken",
         "Belmeken summit",
@@ -99,11 +95,13 @@
         "Managed",
         "London",
         "Member",
-        "Government: Member"
+        "Government: Member",
+        "Léhon:",
+        "was commune",
+        "January",
+        "was merged"
     ],
     "edges": [
-        "Drowning ===[(crazy]===> Town song):",
-        "The ===[song]===> was written",
         "Red ===[star]===> Belgrade (women's",
         "Administrative ===[training]===> Institute, Mysore:",
         "Valerie ===[young:]===> Valerie Isobel",
@@ -251,6 +249,8 @@
         "Was ===[master]===> Pembroke Hall,",
         "Apsley ===[road]===> Playground: Apsley",
         "Managed ===[the]===> London",
-        "Member ===[the]===> Government: Member"
+        "Member ===[the]===> Government: Member",
+        "Léhon: ===[léhon]===> was commune",
+        "January ===[2018,]===> was merged"
     ]
 }
