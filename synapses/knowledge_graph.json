@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Light: The",
-        "West",
         "Cliff Railway:",
         "Pomacea",
         "Pomacea superba",
@@ -99,10 +97,11 @@
         "Apsley",
         "Playground: Apsley",
         "Managed",
-        "London"
+        "London",
+        "Member",
+        "Government: Member"
     ],
     "edges": [
-        "Endemic ===[central]===> China",
         "Drowning ===[(crazy]===> Town song):",
         "The ===[song]===> was written",
         "Red ===[star]===> Belgrade (women's",
@@ -251,6 +250,7 @@
         "John ===[young]===> (Regius Professor):",
         "Was ===[master]===> Pembroke Hall,",
         "Apsley ===[road]===> Playground: Apsley",
-        "Managed ===[the]===> London"
+        "Managed ===[the]===> London",
+        "Member ===[the]===> Government: Member"
     ]
 }
