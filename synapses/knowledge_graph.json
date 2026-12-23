@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Entomophaga grylli",
-        "The",
         "agent one",
         "Carman",
         "American educator",
@@ -99,10 +97,11 @@
         "Hideki",
         "Hideki Yoshimoto",
         "His",
-        "focuses bridging"
+        "focuses bridging",
+        "Intimidation",
+        "1982: Intimidation"
     ],
     "edges": [
-        "She ===[competed]===> the 1958,",
         "Sad ===[love]===> Story: Sad",
         "Newport ===[news]===> Shipbuilding: Newport",
         "Kopanki, ===[greater]===> Poland Voivodeship:",
@@ -251,6 +250,7 @@
         "January ===[2018,]===> was merged",
         "Pommerieux: ===[pommerieux]===> commune the",
         "Hideki ===[yoshimoto:]===> Hideki Yoshimoto",
-        "His ===[work]===> focuses bridging"
+        "His ===[work]===> focuses bridging",
+        "Intimidation ===[act,]===> 1982: Intimidation"
     ]
 }
