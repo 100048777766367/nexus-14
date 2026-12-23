@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Colombia and",
-        "Belmeken",
         "Belmeken summit",
         "Holy",
         "Church, Exmouth:",
@@ -99,10 +97,11 @@
         "Léhon:",
         "was commune",
         "January",
-        "was merged"
+        "was merged",
+        "Pommerieux:",
+        "commune the"
     ],
     "edges": [
-        "Red ===[star]===> Belgrade (women's",
         "Administrative ===[training]===> Institute, Mysore:",
         "Valerie ===[young:]===> Valerie Isobel",
         "She ===[competed]===> the 1958,",
@@ -251,6 +250,7 @@
         "Managed ===[the]===> London",
         "Member ===[the]===> Government: Member",
         "Léhon: ===[léhon]===> was commune",
-        "January ===[2018,]===> was merged"
+        "January ===[2018,]===> was merged",
+        "Pommerieux: ===[pommerieux]===> commune the"
     ]
 }
