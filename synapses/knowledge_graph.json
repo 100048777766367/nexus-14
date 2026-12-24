@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "agent one",
-        "Carman",
-        "American educator",
         "Serving",
         "Medal Contest",
         "Mexico–nicaragua",
@@ -99,11 +96,12 @@
         "His",
         "focuses bridging",
         "Intimidation",
-        "1982: Intimidation"
+        "1982: Intimidation",
+        "Heterololigo:",
+        "monotypic genus",
+        "classif"
     ],
     "edges": [
-        "Sad ===[love]===> Story: Sad",
-        "Newport ===[news]===> Shipbuilding: Newport",
         "Kopanki, ===[greater]===> Poland Voivodeship:",
         "Venango ===[township,]===> Erie County,",
         "The ===[population]===> was 2,253",
@@ -251,6 +249,8 @@
         "Pommerieux: ===[pommerieux]===> commune the",
         "Hideki ===[yoshimoto:]===> Hideki Yoshimoto",
         "His ===[work]===> focuses bridging",
-        "Intimidation ===[act,]===> 1982: Intimidation"
+        "Intimidation ===[act,]===> 1982: Intimidation",
+        "Heterololigo: ===[heterololigo]===> monotypic genus",
+        "Was ===[formerly]===> classif"
     ]
 }
