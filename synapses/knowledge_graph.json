@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Serving",
-        "Medal Contest",
         "Mexico–nicaragua",
         "The nations",
         "Shota",
@@ -99,10 +97,11 @@
         "1982: Intimidation",
         "Heterololigo:",
         "monotypic genus",
-        "classif"
+        "classif",
+        "Quraysh:",
+        "Quraysh were"
     ],
     "edges": [
-        "Kopanki, ===[greater]===> Poland Voivodeship:",
         "Venango ===[township,]===> Erie County,",
         "The ===[population]===> was 2,253",
         "Roosevelt ===[state]===> Park: Roosevelt",
@@ -251,6 +250,7 @@
         "His ===[work]===> focuses bridging",
         "Intimidation ===[act,]===> 1982: Intimidation",
         "Heterololigo: ===[heterololigo]===> monotypic genus",
-        "Was ===[formerly]===> classif"
+        "Was ===[formerly]===> classif",
+        "Quraysh: ===[the]===> Quraysh were"
     ]
 }
