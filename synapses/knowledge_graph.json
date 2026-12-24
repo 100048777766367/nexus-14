@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Mexico–nicaragua",
-        "The nations",
-        "Shota",
         "Shota Kurosawa",
         "Acridinae:",
         "grasshopper subfamily",
@@ -99,11 +96,12 @@
         "monotypic genus",
         "classif",
         "Quraysh:",
-        "Quraysh were"
+        "Quraysh were",
+        "Ligado",
+        "Ligado Você",
+        "released Philips"
     ],
     "edges": [
-        "Venango ===[township,]===> Erie County,",
-        "The ===[population]===> was 2,253",
         "Roosevelt ===[state]===> Park: Roosevelt",
         "Ahmed ===[shawqi:]===> Ahmed Shawqi,",
         "Pinky ===[(film):]===> Pinky 1949",
@@ -251,6 +249,8 @@
         "Intimidation ===[act,]===> 1982: Intimidation",
         "Heterololigo: ===[heterololigo]===> monotypic genus",
         "Was ===[formerly]===> classif",
-        "Quraysh: ===[the]===> Quraysh were"
+        "Quraysh: ===[the]===> Quraysh were",
+        "Ligado ===[você:]===> Ligado Você",
+        "Was ===[first]===> released Philips"
     ]
 }
