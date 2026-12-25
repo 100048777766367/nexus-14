@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Shota Kurosawa",
-        "Acridinae:",
         "grasshopper subfamily",
         "Larry",
         "Laurence Earl",
@@ -99,10 +97,11 @@
         "Quraysh were",
         "Ligado",
         "Ligado Você",
-        "released Philips"
+        "released Philips",
+        "Chastity",
+        "Chastity Bites"
     ],
     "edges": [
-        "Roosevelt ===[state]===> Park: Roosevelt",
         "Ahmed ===[shawqi:]===> Ahmed Shawqi,",
         "Pinky ===[(film):]===> Pinky 1949",
         "The ===[screenplay]===> was adapted",
@@ -251,6 +250,7 @@
         "Was ===[formerly]===> classif",
         "Quraysh: ===[the]===> Quraysh were",
         "Ligado ===[você:]===> Ligado Você",
-        "Was ===[first]===> released Philips"
+        "Was ===[first]===> released Philips",
+        "Chastity ===[bites:]===> Chastity Bites"
     ]
 }
