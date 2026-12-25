@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Isabelle",
-        "Isabelle Frances",
-        "December",
         "she",
         "Choryń:",
         "village the",
@@ -99,11 +96,12 @@
         "Chastity Bites",
         "Seventies",
         "\"Seventies\" 1993",
-        "composed and"
+        "composed and",
+        "Teg",
+        "Teg: Teg",
+        "Varanasi and"
     ],
     "edges": [
-        "The ===[screenplay]===> was adapted",
-        "Arkansas ===[highway]===> Arkansas Highway",
         "Km) ===[runs]===> fro",
         "Krasnojarsk ===[(meteorite):]===> Krasnojarsk was",
         "Wallumbilla ===[railway]===> station: Wallumbilla",
@@ -251,6 +249,8 @@
         "Was ===[first]===> released Philips",
         "Chastity ===[bites:]===> Chastity Bites",
         "Seventies ===[(song):]===> \"Seventies\" 1993",
-        "Was ===[written,]===> composed and"
+        "Was ===[written,]===> composed and",
+        "Teg ===[ali]===> Teg: Teg",
+        "Was ===[from]===> Varanasi and"
     ]
 }
