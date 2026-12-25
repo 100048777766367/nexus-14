@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "grasshopper subfamily",
-        "Larry",
-        "Laurence Earl",
         "Isabelle",
         "Isabelle Frances",
         "December",
@@ -99,11 +96,12 @@
         "Ligado Você",
         "released Philips",
         "Chastity",
-        "Chastity Bites"
+        "Chastity Bites",
+        "Seventies",
+        "\"Seventies\" 1993",
+        "composed and"
     ],
     "edges": [
-        "Ahmed ===[shawqi:]===> Ahmed Shawqi,",
-        "Pinky ===[(film):]===> Pinky 1949",
         "The ===[screenplay]===> was adapted",
         "Arkansas ===[highway]===> Arkansas Highway",
         "Km) ===[runs]===> fro",
@@ -251,6 +249,8 @@
         "Quraysh: ===[the]===> Quraysh were",
         "Ligado ===[você:]===> Ligado Você",
         "Was ===[first]===> released Philips",
-        "Chastity ===[bites:]===> Chastity Bites"
+        "Chastity ===[bites:]===> Chastity Bites",
+        "Seventies ===[(song):]===> \"Seventies\" 1993",
+        "Was ===[written,]===> composed and"
     ]
 }
