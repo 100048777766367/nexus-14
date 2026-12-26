@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Meydan Racecourse",
-        "half mile",
         "Andrew",
         "Andrew Hickenlooper",
         "Supermax",
@@ -99,10 +97,11 @@
         "Let",
         "Out Heart",
         "Brochis",
-        "Brochis leopardus,"
+        "Brochis leopardus,",
+        "Hotel",
+        "explosion: January"
     ],
     "edges": [
-        "Wallumbilla ===[railway]===> station: Wallumbilla",
         "Served ===[the]===> tow",
         "Erin ===[matson]===> (field hockey):",
         "Brad ===[porter:]===> Bradley Porter",
@@ -251,6 +250,7 @@
         "Teg ===[ali]===> Teg: Teg",
         "Was ===[from]===> Varanasi and",
         "Let ===[song]===> Out Heart",
-        "Brochis ===[leopardus:]===> Brochis leopardus,"
+        "Brochis ===[leopardus:]===> Brochis leopardus,",
+        "Hotel ===[pathfinder]===> explosion: January"
     ]
 }
