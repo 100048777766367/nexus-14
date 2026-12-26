@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Supermax",
-        "series): Supermax",
-        "Tunhovdfjorden:",
-        "lake Nore",
         "has area",
         "All",
         "Anglo-Indian Association:",
@@ -99,11 +95,13 @@
         "Hotel",
         "explosion: January",
         "Proximity",
-        "proximity fuze"
+        "proximity fuze",
+        "Valfarta:",
+        "municipality located",
+        "According",
+        "2004 census"
     ],
     "edges": [
-        "Erin ===[matson]===> (field hockey):",
-        "Brad ===[porter:]===> Bradley Porter",
         "Universidade ===[paz:]===> Universidade Paz",
         "Vegyn: ===[joseph]===> Winger Thornalley,",
         "Japan ===[national]===> Route 142:",
@@ -251,6 +249,8 @@
         "Let ===[song]===> Out Heart",
         "Brochis ===[leopardus:]===> Brochis leopardus,",
         "Hotel ===[pathfinder]===> explosion: January",
-        "Proximity ===[fuze:]===> proximity fuze"
+        "Proximity ===[fuze:]===> proximity fuze",
+        "Valfarta: ===[valfarta]===> municipality located",
+        "According ===[the]===> 2004 census"
     ]
 }
