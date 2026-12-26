@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "village the",
-        "Meydan",
         "Meydan Racecourse",
         "half mile",
         "Andrew",
@@ -99,10 +97,11 @@
         "Teg: Teg",
         "Varanasi and",
         "Let",
-        "Out Heart"
+        "Out Heart",
+        "Brochis",
+        "Brochis leopardus,"
     ],
     "edges": [
-        "Krasnojarsk ===[(meteorite):]===> Krasnojarsk was",
         "Wallumbilla ===[railway]===> station: Wallumbilla",
         "Served ===[the]===> tow",
         "Erin ===[matson]===> (field hockey):",
@@ -251,6 +250,7 @@
         "Was ===[written,]===> composed and",
         "Teg ===[ali]===> Teg: Teg",
         "Was ===[from]===> Varanasi and",
-        "Let ===[song]===> Out Heart"
+        "Let ===[song]===> Out Heart",
+        "Brochis ===[leopardus:]===> Brochis leopardus,"
     ]
 }
