@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Andrew",
-        "Andrew Hickenlooper",
         "Supermax",
         "series): Supermax",
         "Tunhovdfjorden:",
@@ -99,10 +97,11 @@
         "Brochis",
         "Brochis leopardus,",
         "Hotel",
-        "explosion: January"
+        "explosion: January",
+        "Proximity",
+        "proximity fuze"
     ],
     "edges": [
-        "Served ===[the]===> tow",
         "Erin ===[matson]===> (field hockey):",
         "Brad ===[porter:]===> Bradley Porter",
         "Universidade ===[paz:]===> Universidade Paz",
@@ -251,6 +250,7 @@
         "Was ===[from]===> Varanasi and",
         "Let ===[song]===> Out Heart",
         "Brochis ===[leopardus:]===> Brochis leopardus,",
-        "Hotel ===[pathfinder]===> explosion: January"
+        "Hotel ===[pathfinder]===> explosion: January",
+        "Proximity ===[fuze:]===> proximity fuze"
     ]
 }
