@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "she",
-        "Choryń:",
         "village the",
         "Meydan",
         "Meydan Racecourse",
@@ -99,10 +97,11 @@
         "composed and",
         "Teg",
         "Teg: Teg",
-        "Varanasi and"
+        "Varanasi and",
+        "Let",
+        "Out Heart"
     ],
     "edges": [
-        "Km) ===[runs]===> fro",
         "Krasnojarsk ===[(meteorite):]===> Krasnojarsk was",
         "Wallumbilla ===[railway]===> station: Wallumbilla",
         "Served ===[the]===> tow",
@@ -251,6 +250,7 @@
         "Seventies ===[(song):]===> \"Seventies\" 1993",
         "Was ===[written,]===> composed and",
         "Teg ===[ali]===> Teg: Teg",
-        "Was ===[from]===> Varanasi and"
+        "Was ===[from]===> Varanasi and",
+        "Let ===[song]===> Out Heart"
     ]
 }
