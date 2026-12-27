@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Anglo-Indian Association:",
-        "Ōta",
-        "Ōta Jinja",
         "Dude",
         "Winner: Dude",
         "Berea,",
@@ -99,11 +96,12 @@
         "According",
         "2004 census",
         "Emy",
-        "Emy Oscaria"
+        "Emy Oscaria",
+        "Reservoir: Green",
+        "The",
+        "Mountain"
     ],
     "edges": [
-        "Vegyn: ===[joseph]===> Winger Thornalley,",
-        "Japan ===[national]===> Route 142:",
         "Ghorawadi ===[caves:]===> The Ghorawadi",
         "Claire ===[holt]===> (art historian):",
         "Velabrum: ===[the]===> Velabrum the",
@@ -251,6 +249,8 @@
         "Proximity ===[fuze:]===> proximity fuze",
         "Valfarta: ===[valfarta]===> municipality located",
         "According ===[the]===> 2004 census",
-        "Emy ===[fick:]===> Emy Oscaria"
+        "Emy ===[fick:]===> Emy Oscaria",
+        "Green ===[mountain]===> Reservoir: Green",
+        "The ===[green]===> Mountain"
     ]
 }

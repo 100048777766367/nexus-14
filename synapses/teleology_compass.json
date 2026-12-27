@@ -1,11 +1,11 @@
 {
-    "ho_chi_minh_ethical_score": 0.9688,
+    "ho_chi_minh_ethical_score": 0.9719,
     "virtues": {
-        "can_diligence": 0.994,
-        "kiem_frugality": 0.9564,
-        "liem_integrity": 0.9456,
-        "chinh_righteousness": 0.9987,
-        "chi_cong_vo_tu_impartiality": 0.9492
+        "can_diligence": 0.997,
+        "kiem_frugality": 0.96,
+        "liem_integrity": 0.9501,
+        "chinh_righteousness": 0.9989,
+        "chi_cong_vo_tu_impartiality": 0.9534
     },
     "veto": false
 }
