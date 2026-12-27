@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Dude",
-        "Winner: Dude",
-        "Berea,",
-        "Berea city",
         "Its",
         "was 18,545",
         "Chakravakam",
@@ -99,11 +95,13 @@
         "Emy Oscaria",
         "Reservoir: Green",
         "The",
-        "Mountain"
+        "Mountain",
+        "Ducati",
+        "The Ducati",
+        "In)",
+        "sport bike"
     ],
     "edges": [
-        "Ghorawadi ===[caves:]===> The Ghorawadi",
-        "Claire ===[holt]===> (art historian):",
         "Velabrum: ===[the]===> Velabrum the",
         "Mirza ===[davud]===> Huseynov: Mirza",
         "Fragrant ===[world:]===> Fragrant World",
@@ -251,6 +249,8 @@
         "According ===[the]===> 2004 census",
         "Emy ===[fick:]===> Emy Oscaria",
         "Green ===[mountain]===> Reservoir: Green",
-        "The ===[green]===> Mountain"
+        "The ===[green]===> Mountain",
+        "Ducati ===[1299:]===> The Ducati",
+        "In) ===[ducati]===> sport bike"
     ]
 }
