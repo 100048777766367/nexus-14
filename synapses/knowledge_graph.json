@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "has area",
-        "All",
         "Anglo-Indian Association:",
         "Ōta",
         "Ōta Jinja",
@@ -99,10 +97,11 @@
         "Valfarta:",
         "municipality located",
         "According",
-        "2004 census"
+        "2004 census",
+        "Emy",
+        "Emy Oscaria"
     ],
     "edges": [
-        "Universidade ===[paz:]===> Universidade Paz",
         "Vegyn: ===[joseph]===> Winger Thornalley,",
         "Japan ===[national]===> Route 142:",
         "Ghorawadi ===[caves:]===> The Ghorawadi",
@@ -251,6 +250,7 @@
         "Hotel ===[pathfinder]===> explosion: January",
         "Proximity ===[fuze:]===> proximity fuze",
         "Valfarta: ===[valfarta]===> municipality located",
-        "According ===[the]===> 2004 census"
+        "According ===[the]===> 2004 census",
+        "Emy ===[fick:]===> Emy Oscaria"
     ]
 }
