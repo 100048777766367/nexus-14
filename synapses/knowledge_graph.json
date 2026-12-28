@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Exoneura",
-        "Exoneura excavata,",
         "Sophie",
         "Marie-Sophie Germain",
         "Despite",
@@ -99,10 +97,11 @@
         "(author): Robert",
         "Reid",
         "author and",
-        "two novels,"
+        "two novels,",
+        "Luktvatnet:",
+        "lake that"
     ],
     "edges": [
-        "Cithaeron ===[contentum:]===> Cithaeron contentum",
         "Endemic ===[south]===> Africa",
         "Beyazıt ===[tower:]===> Beyazıt Tower,",
         "Hing ===[tung]===> Estate: Hing",
@@ -251,6 +250,7 @@
         "In) ===[ducati]===> sport bike",
         "Robert ===[reid]===> (author): Robert",
         "Reid ===[american]===> author and",
-        "The ===[author]===> two novels,"
+        "The ===[author]===> two novels,",
+        "Luktvatnet: ===[luktvatnet]===> lake that"
     ]
 }
