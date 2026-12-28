@@ -1,10 +1,5 @@
 {
     "nodes": [
-        "Its",
-        "was 18,545",
-        "Chakravakam",
-        "series): Chakravakam",
-        "aired Gemini",
         "Exoneura",
         "Exoneura excavata,",
         "Sophie",
@@ -99,12 +94,14 @@
         "Ducati",
         "The Ducati",
         "In)",
-        "sport bike"
+        "sport bike",
+        "Robert",
+        "(author): Robert",
+        "Reid",
+        "author and",
+        "two novels,"
     ],
     "edges": [
-        "Velabrum: ===[the]===> Velabrum the",
-        "Mirza ===[davud]===> Huseynov: Mirza",
-        "Fragrant ===[world:]===> Fragrant World",
         "Cithaeron ===[contentum:]===> Cithaeron contentum",
         "Endemic ===[south]===> Africa",
         "Beyazıt ===[tower:]===> Beyazıt Tower,",
@@ -251,6 +248,9 @@
         "Green ===[mountain]===> Reservoir: Green",
         "The ===[green]===> Mountain",
         "Ducati ===[1299:]===> The Ducati",
-        "In) ===[ducati]===> sport bike"
+        "In) ===[ducati]===> sport bike",
+        "Robert ===[reid]===> (author): Robert",
+        "Reid ===[american]===> author and",
+        "The ===[author]===> two novels,"
     ]
 }
