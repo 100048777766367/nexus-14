@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Green",
-        "(Karachi Breeze):",
-        "French",
         "Federation: The",
         "Was",
         "1920, and",
@@ -99,11 +96,12 @@
         "While",
         "broader term",
         "Floating",
-        "power plant:"
+        "power plant:",
+        "Open",
+        "Open Canyon",
+        "was formed"
     ],
     "edges": [
-        "The ===[estate]===> was constructed",
-        "Chille: ===[chille]===> commune the",
         "Novgorodsky ===[district:]===> Novgorodsky District",
         "Fuchsia: ===[fuchsia]===> genus flowering",
         "Moila ===[danda:]===> Moila Danda",
@@ -251,6 +249,8 @@
         "Luktvatnet: ===[luktvatnet]===> lake that",
         "Korean ===[americans:]===> Korean Americans",
         "While ===[the]===> broader term",
-        "Floating ===[nuclear]===> power plant:"
+        "Floating ===[nuclear]===> power plant:",
+        "Open ===[canyon:]===> Open Canyon",
+        "The ===[canyon]===> was formed"
     ]
 }
