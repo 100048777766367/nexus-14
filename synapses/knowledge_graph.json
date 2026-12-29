@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Steinbach,",
-        "Steinbach commune",
         "Green",
         "(Karachi Breeze):",
         "French",
@@ -99,10 +97,11 @@
         "Korean",
         "Korean Americans",
         "While",
-        "broader term"
+        "broader term",
+        "Floating",
+        "power plant:"
     ],
     "edges": [
-        "Hing ===[tung]===> Estate: Hing",
         "The ===[estate]===> was constructed",
         "Chille: ===[chille]===> commune the",
         "Novgorodsky ===[district:]===> Novgorodsky District",
@@ -251,6 +250,7 @@
         "The ===[author]===> two novels,",
         "Luktvatnet: ===[luktvatnet]===> lake that",
         "Korean ===[americans:]===> Korean Americans",
-        "While ===[the]===> broader term"
+        "While ===[the]===> broader term",
+        "Floating ===[nuclear]===> power plant:"
     ]
 }
