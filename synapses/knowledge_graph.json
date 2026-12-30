@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Hails",
-        "Abeokuta Ogun",
         "Marjan",
         "Maria Janna",
         "Turmstraße",
@@ -99,10 +97,11 @@
         "Wiesent river",
         "Right",
         "the river",
-        "river"
+        "river",
+        "Jakob",
+        "Pettersen: Jakob"
     ],
     "edges": [
-        "Originally ===[launched]===> the Etak,",
         "Subaru ===[sumo:]===> The Subaru",
         "Cool ===[runnings:]===> Cool Runnings",
         "Jaeger's ===[anetia:]===> The Jaeger's",
@@ -251,6 +250,7 @@
         "Knee ===[replacement:]===> Knee replacement,",
         "Wiesent ===[(regnitz):]===> Wiesent river",
         "Right ===[tributary]===> the river",
-        "The ===[main]===> river"
+        "The ===[main]===> river",
+        "Jakob ===[martin]===> Pettersen: Jakob"
     ]
 }
