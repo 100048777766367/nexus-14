@@ -1,10 +1,5 @@
 {
     "nodes": [
-        "1920, and",
-        "Killin'",
-        "\"Killin' Good\"",
-        "Gbenga",
-        "Gbenga Adeyinka",
         "Hails",
         "Abeokuta Ogun",
         "Marjan",
@@ -99,12 +94,14 @@
         "Open Canyon",
         "was formed",
         "Knee",
-        "Knee replacement,"
+        "Knee replacement,",
+        "Wiesent",
+        "Wiesent river",
+        "Right",
+        "the river",
+        "river"
     ],
     "edges": [
-        "Fuchsia: ===[fuchsia]===> genus flowering",
-        "Moila ===[danda:]===> Moila Danda",
-        "Schooner ===[vega:]===> Vega two-masted,",
         "Originally ===[launched]===> the Etak,",
         "Subaru ===[sumo:]===> The Subaru",
         "Cool ===[runnings:]===> Cool Runnings",
@@ -251,6 +248,9 @@
         "Floating ===[nuclear]===> power plant:",
         "Open ===[canyon:]===> Open Canyon",
         "The ===[canyon]===> was formed",
-        "Knee ===[replacement:]===> Knee replacement,"
+        "Knee ===[replacement:]===> Knee replacement,",
+        "Wiesent ===[(regnitz):]===> Wiesent river",
+        "Right ===[tributary]===> the river",
+        "The ===[main]===> river"
     ]
 }
