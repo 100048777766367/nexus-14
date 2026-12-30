@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Federation: The",
-        "Was",
         "1920, and",
         "Killin'",
         "\"Killin' Good\"",
@@ -99,10 +97,11 @@
         "power plant:",
         "Open",
         "Open Canyon",
-        "was formed"
+        "was formed",
+        "Knee",
+        "Knee replacement,"
     ],
     "edges": [
-        "Novgorodsky ===[district:]===> Novgorodsky District",
         "Fuchsia: ===[fuchsia]===> genus flowering",
         "Moila ===[danda:]===> Moila Danda",
         "Schooner ===[vega:]===> Vega two-masted,",
@@ -251,6 +250,7 @@
         "While ===[the]===> broader term",
         "Floating ===[nuclear]===> power plant:",
         "Open ===[canyon:]===> Open Canyon",
-        "The ===[canyon]===> was formed"
+        "The ===[canyon]===> was formed",
+        "Knee ===[replacement:]===> Knee replacement,"
     ]
 }
