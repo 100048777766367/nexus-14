@@ -1,6 +1,5 @@
 {
     "nodes": [
-        "Marjan",
         "Maria Janna",
         "Turmstraße",
         "Turmstraße Berlin",
@@ -99,10 +98,10 @@
         "the river",
         "river",
         "Jakob",
-        "Pettersen: Jakob"
+        "Pettersen: Jakob",
+        "Ringo George:"
     ],
     "edges": [
-        "Subaru ===[sumo:]===> The Subaru",
         "Cool ===[runnings:]===> Cool Runnings",
         "Jaeger's ===[anetia:]===> The Jaeger's",
         "Found ===[the]===> Dominican Republic",
@@ -251,6 +250,7 @@
         "Wiesent ===[(regnitz):]===> Wiesent river",
         "Right ===[tributary]===> the river",
         "The ===[main]===> river",
-        "Jakob ===[martin]===> Pettersen: Jakob"
+        "Jakob ===[martin]===> Pettersen: Jakob",
+        "John ===[paul]===> Ringo George:"
     ]
 }
