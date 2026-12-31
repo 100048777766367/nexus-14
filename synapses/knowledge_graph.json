@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Maria Janna",
-        "Turmstraße",
         "Turmstraße Berlin",
         "located fare",
         "James",
@@ -99,10 +97,11 @@
         "river",
         "Jakob",
         "Pettersen: Jakob",
-        "Ringo George:"
+        "Ringo George:",
+        "Midnight",
+        "The Untold"
     ],
     "edges": [
-        "Cool ===[runnings:]===> Cool Runnings",
         "Jaeger's ===[anetia:]===> The Jaeger's",
         "Found ===[the]===> Dominican Republic",
         "Ross: ===[jerry]===> Lynn Ross",
@@ -251,6 +250,7 @@
         "Right ===[tributary]===> the river",
         "The ===[main]===> river",
         "Jakob ===[martin]===> Pettersen: Jakob",
-        "John ===[paul]===> Ringo George:"
+        "John ===[paul]===> Ringo George:",
+        "Midnight ===[chernobyl:]===> The Untold"
     ]
 }
