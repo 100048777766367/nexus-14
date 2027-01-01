@@ -1,6 +1,5 @@
 {
     "nodes": [
-        "Turmstraße Berlin",
         "located fare",
         "James",
         "neighbourhood Toronto,",
@@ -99,10 +98,10 @@
         "Pettersen: Jakob",
         "Ringo George:",
         "Midnight",
-        "The Untold"
+        "The Untold",
+        "Vahl-lès-bénestroff:"
     ],
     "edges": [
-        "Jaeger's ===[anetia:]===> The Jaeger's",
         "Found ===[the]===> Dominican Republic",
         "Ross: ===[jerry]===> Lynn Ross",
         "Dreams ===[(evermore]===> album): Dreams",
@@ -251,6 +250,7 @@
         "The ===[main]===> river",
         "Jakob ===[martin]===> Pettersen: Jakob",
         "John ===[paul]===> Ringo George:",
-        "Midnight ===[chernobyl:]===> The Untold"
+        "Midnight ===[chernobyl:]===> The Untold",
+        "Vahl-lès-bénestroff: ===[vahl-lès-bénestroff]===> commune the"
     ]
 }
