@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "northeast corner",
-        "Põlva",
         "Põlva Lootos",
         "was founded",
         "Lootospark",
@@ -99,10 +97,11 @@
         "Alameda",
         "Alameda Park",
         "Adjoining",
-        "Keck Park"
+        "Keck Park",
+        "Camden",
+        "Fire Historic"
     ],
     "edges": [
-        "Dreams ===[(evermore]===> album): Dreams",
         "Susie ===[lewis:]===> Susie Lewis",
         "She ===[best]===> known for",
         "Munroe ===[was]===> American businessman",
@@ -251,6 +250,7 @@
         "Midnight ===[chernobyl:]===> The Untold",
         "Vahl-lès-bénestroff: ===[vahl-lès-bénestroff]===> commune the",
         "Alameda ===[park:]===> Alameda Park",
-        "Adjoining ===[alice]===> Keck Park"
+        "Adjoining ===[alice]===> Keck Park",
+        "Camden ===[great]===> Fire Historic"
     ]
 }
