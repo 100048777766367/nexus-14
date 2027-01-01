@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "located fare",
-        "James",
-        "neighbourhood Toronto,",
-        "Lies",
         "northeast corner",
         "Põlva",
         "Põlva Lootos",
@@ -99,11 +95,13 @@
         "Ringo George:",
         "Midnight",
         "The Untold",
-        "Vahl-lès-bénestroff:"
+        "Vahl-lès-bénestroff:",
+        "Alameda",
+        "Alameda Park",
+        "Adjoining",
+        "Keck Park"
     ],
     "edges": [
-        "Found ===[the]===> Dominican Republic",
-        "Ross: ===[jerry]===> Lynn Ross",
         "Dreams ===[(evermore]===> album): Dreams",
         "Susie ===[lewis:]===> Susie Lewis",
         "She ===[best]===> known for",
@@ -251,6 +249,8 @@
         "Jakob ===[martin]===> Pettersen: Jakob",
         "John ===[paul]===> Ringo George:",
         "Midnight ===[chernobyl:]===> The Untold",
-        "Vahl-lès-bénestroff: ===[vahl-lès-bénestroff]===> commune the"
+        "Vahl-lès-bénestroff: ===[vahl-lès-bénestroff]===> commune the",
+        "Alameda ===[park:]===> Alameda Park",
+        "Adjoining ===[alice]===> Keck Park"
     ]
 }
