@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Põlva Lootos",
-        "was founded",
         "Lootospark",
         "home stad",
         "the Rain",
@@ -99,7 +97,9 @@
         "Adjoining",
         "Keck Park",
         "Camden",
-        "Fire Historic"
+        "Fire Historic",
+        "Nexus-14:",
+        "Giao Điểm"
     ],
     "edges": [
         "Susie ===[lewis:]===> Susie Lewis",
