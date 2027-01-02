@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Lootospark",
-        "home stad",
         "the Rain",
         "Wild",
         "identification and",
@@ -99,10 +97,11 @@
         "Camden",
         "Fire Historic",
         "Nexus-14:",
-        "Giao Điểm"
+        "Giao Điểm",
+        "Blue–white",
+        "The blue–white"
     ],
     "edges": [
-        "Susie ===[lewis:]===> Susie Lewis",
         "She ===[best]===> known for",
         "Munroe ===[was]===> American businessman",
         "Easley ===[served]===> the Oklahoma",
@@ -251,6 +250,7 @@
         "Vahl-lès-bénestroff: ===[vahl-lès-bénestroff]===> commune the",
         "Alameda ===[park:]===> Alameda Park",
         "Adjoining ===[alice]===> Keck Park",
-        "Camden ===[great]===> Fire Historic"
+        "Camden ===[great]===> Fire Historic",
+        "Blue–white ===[screen:]===> The blue–white"
     ]
 }
